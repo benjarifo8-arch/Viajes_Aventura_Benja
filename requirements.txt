@@ -1,0 +1,5 @@
+peewee
+pymysql
+bcrypt
+maskpass
+python-dotenv
